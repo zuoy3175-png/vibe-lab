@@ -1,0 +1,4 @@
+interface:
+  display_name: "科技实验室"
+  short_description: "为 AI 实验短片设计分镜、渲染竖屏动效并同步配乐与音效"
+  default_prompt: "使用 $vibe-lab 为我的新选题设计一条科技实验短片，先给我六张关键画面。"
